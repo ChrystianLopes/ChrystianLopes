@@ -1,6 +1,6 @@
 ### Olá!! Eu sou o Chrystian👋
 
-- 💼 Fullstack Developer
+- 💼 Backend Software Engineer
 - 📖 Graduado em Analise e Desenvolvimento de Sistemas
 - 👨‍🎓 Graduado em Direito
 
